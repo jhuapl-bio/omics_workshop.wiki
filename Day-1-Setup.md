@@ -135,3 +135,4 @@ BiocManager::install("mia")
 ```
 This package is different because it is hosted at a different location. We will be using data from this package in the workshop. 
 
+[Next-Page, Day 3](wiki/Day-3-‐-Alignment-and-Consensus-Assembly)
