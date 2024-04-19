@@ -161,3 +161,5 @@ mkdir -p  ~/omics_workshop/downloads/ \
 ```
 
 If you ran the `install.sh` script you should already have it in the correct location
+
+[Day 6](wiki/Day-6-Phylogenetics)
