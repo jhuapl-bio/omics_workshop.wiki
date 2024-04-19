@@ -49,7 +49,7 @@ brew install wget
 ```
 
 
-If you need additional help, see [manual steps](manual_install.MD)
+If you need additional help, see [manual steps](https://github.com/jhuapl-bio/omics_workshop/blob/main/manual_install.MD)
 
 ### Updating at any point
 
