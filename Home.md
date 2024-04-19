@@ -7,4 +7,4 @@ We will allow users to copy+paste their commands into their environments as need
 
 Please follow the daily sessions in the right-hand side for any hands-on activity you will be performing
 
-[Next-Page](https://github.com/jhuapl-bio/omics_workshop/wiki/Day-1-Setup)
+[Next-Page, Day 1](wiki/Day-1-Setup)
