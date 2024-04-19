@@ -389,7 +389,8 @@ Neisseria_gonorrhoeae_strain_TUM19854   983869  .       G       A       10.7923 
 ```
 For example, let's look at position 983869 of Neisseria gonorrhoeae in the file ^ and in IGV
 
+![IGV](https://github.com/jhuapl-bio/omics_workshop/blob/main/imgs/IGV_variant_ng.png)
 
-![IGV](imgs/IGV_variant_ng.png)
+
 
 [Day 4 - Metagenomics](Day-4-Metagenomics)
