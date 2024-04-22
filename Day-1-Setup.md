@@ -3,6 +3,16 @@
 
 **Important Note**: All files can be accessed directly in the [GitHub](https://github.com/jhuapl-bio/omics_workshop) or at the website [here](https://jhuapl-bio.github.io/omics_workshop/)
 
+
+When you complete the install script with success, always run:
+
+```
+conda activate omics_workshop
+```
+
+whenever you open a new WSL2 or Terminal instance
+
+
 ### Installation of Pre-requisites
 
 There should only be 1 requirement to install for Linux users and 2 for both Mac and Windows. 
@@ -47,6 +57,15 @@ Then, run:
 ```
 brew install wget 
 ```
+
+
+
+Always run when you start a new terminal
+
+```
+conda activate omics_workshop
+```
+
 
 
 If you need additional help, see [manual steps](https://github.com/jhuapl-bio/omics_workshop/blob/main/manual_install.MD)
