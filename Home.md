@@ -7,4 +7,13 @@ We will allow users to copy+paste their commands into their environments as need
 
 Please follow the daily sessions in the right-hand side for any hands-on activity you will be performing
 
+
+## Starting the Conda Env
+
+IF you followed Day 1 install procedures, whenever you open the terminal (or WSL for Windows), always run 
+
+```
+conda activate omics_workshop
+```
+
 [Next-Page, Day 1](wiki/Day-1-Setup)
