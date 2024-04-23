@@ -13,7 +13,7 @@ Please follow the daily sessions in the right-hand side for any hands-on activit
 IF you followed Day 1 install procedures, whenever you open the terminal (or WSL for Windows), always run 
 
 ```
-conda activate omics_workshop
+cd ~/omics_workshop && conda activate omics_workshop
 ```
 
 [Next-Page, Day 1](wiki/Day-1-Setup)
