@@ -59,7 +59,11 @@ bowtie2 \
 - `-b` Convert the SAM output to BAM format (compressed SAM, can be many magnitudes smaller in size)
 
 
-Your console/terminal should look something like this:
+Your console/terminal should look something like this 
+
+======================================================================
+
+(**DO NOT TYPE THIS**):
 
 ```
 39007 reads; of these:
@@ -79,6 +83,7 @@ Your console/terminal should look something like this:
 90.71% overall alignment rate
 
 ```
+======================================================================
 
 Here, we can see that ~90.7% of all reads aligned at some point with some other stats sprinkled in there. 
 
@@ -92,7 +97,7 @@ In the previous steps, we piped the output of our aligners and another samtools 
 samtools view  alignment/miseq.bam   | head
 ```
 
-- `view` Subcommand to view the content of whatever file in the position index
+- `view` subcommand to view the content of whatever file in the position index
 - `head` a command we pipe to just peak at the top of the file, which follows the `|` command as `samtools view` by default will output to stdout/stderr (your terminal).
 
 Notice how we removed the `-b` parameter, which indicated that we wanted to convert the standard SAM output that is human-readable into the compressed BAM format. Notice how I ran `head` to only get the top 10 lines from the file by default. You can remove the `| head` (we will do this next step) to see the entire file. Be aware that alignment files are typically massive decompressed in most metagenomics samples, reaching 10's of GBs in size in some cases. 
@@ -143,7 +148,11 @@ minimap2 \
 - `-h`  We want to include the header (metadata of the alignment)
 - `-b` Convert the SAM output to BAM format (compressed SAM, can be many magnitudes smaller in size)
 
-Expected command lint stdout/stderr
+Expected command lint stdout/stderr 
+
+======================================================================
+
+(**DO NOT TYPE THIS**)
 
 ```
 [M::mm_idx_gen::0.867*1.23] collected minimizers
@@ -157,7 +166,7 @@ Expected command lint stdout/stderr
 [M::main] CMD: minimap2 -x map-ont -L -a references/test.fasta.gz fastq/ont_reads.fastq.gz
 [M::main] Real time: 3.055 sec; CPU: 6.930 sec; Peak RSS: 0.709 GB
 ```
-
+======================================================================
 
 ## Get general Coverage Stats for your alignments
 
@@ -166,6 +175,10 @@ samtools coverage alignment/miseq.bam
 ```
 
 Expected output 
+
+======================================================================
+
+(**DO NOT TYPE THIS**)
 
 ```
 #rname  startpos        endpos  numreads        covbases        coverage        meandepth       meanbaseq       meanmapq
@@ -180,13 +193,21 @@ Escherichia_coli_str._K-12_substr_MG1655        1       4641652 36      4726    
 Limosilactobacillus_fermentum_strain_EFEL6800   1       2068538 10      1128    0.0545313       0.000602841     40      0.1
 ```
 
+======================================================================
+
 See discussion for meaning of each column for coverage.
 
 Now, do the same for the minimap2 coverage information
 
 ```
 samtools coverage alignment/ont.bam
+```
 
+======================================================================
+
+(**DO NOT TYPE THIS**)
+
+```
 #rname  startpos        endpos  numreads        covbases        coverage        meandepth       meanbaseq       meanmapq
 Staphylococcus_aureus_subsp._aureus_NCTC_8325   1       2821361 907     1629969 57.7724 0.85742 14      59.5
 Pseudomonas_aeruginosa_PAO1     1       6264404 8       117273  1.87205 0.0187205       14      60
@@ -199,6 +220,7 @@ Limosilactobacillus_fermentum_strain_EFEL6800_plasmid_pLBF347   1       34793   
 Saccharomyces_cerevisiae_S288C_chromosome_I     1       230218  47      84078   36.521  0.540918        14      55.3
 
 ```
+======================================================================
 
 ### Making a Histogram of our coverage
 
@@ -207,6 +229,10 @@ samtools coverage --histogram  alignment/miseq.bam -o alignment/miseq.histogram
 ```
 
 It should look like this, with a command: `less alignment/miseq.histogram`
+
+======================================================================
+
+(**DO NOT TYPE THIS**)
 
 ```
 Bacillus_subtilis_subsp._subtilis_str._168 (4.22Mbp)
@@ -235,7 +261,7 @@ Salmonella_enterica_subsp._enterica_serovar_Typhimurium_str_LT2 (4.86Mbp)
 >   0.00% │███  █ ██ █ █ █    █     █   █         █ ██ ██ ███│ Histo max bin:   0.93876%
           1       971.5K    1.94M     2.91M     3.89M      4.86M  
 ```
-
+======================================================================
 
 Where are the gaps? What has a "better" breadth or depth of coverage?
 
@@ -257,7 +283,11 @@ minimap2 \
 - `| samtools sort` We go ahead and output the stdout from the alignment algorithm to samtools to sort on position and reference found.
 
 
-Expected stdout/stderr
+Expected stdout/stderr 
+
+======================================================================
+
+(**DO NOT TYPE THIS**)
 
 ```
 [M::mm_idx_gen::0.873*1.22] collected minimizers
@@ -285,6 +315,8 @@ Limosilactobacillus_fermentum_strain_EFEL6800_plasmid_pLBF347   1       34793   
 Saccharomyces_cerevisiae_S288C_chromosome_I     1       230218  42      84076   36.5202 0.535249        14      60
 
 ```
+======================================================================
+
 
 Notice that only the reads with Q60 mapq have been filtered down. The number of covbases should be lower as well as meandepth and coverage. 
 
@@ -372,6 +404,7 @@ Congrats! You made your first variant-calling file. Let's take a look at the con
 ```
 gzip -dc variants/miseq.bcf  | less
 ```
+
 - `-d` Decompress the bcf file (compressed vcf filename)
 - `-c` Put the contents to the terminal rather than make a new file
 
@@ -387,7 +420,11 @@ To See contents:
 ```
 Near the top (we opened it in `less`, use `q` to quit) there is a lot of metadata. Unimportant, for the most part to use, but to downstream steps.
 
-Let's use the down-arrows on our keyboard to scroll to the actual contents of the variant analysis, which looks like:
+Let's use the down-arrows on our keyboard to scroll to the actual contents of the variant analysis, which looks like 
+
+======================================================================
+
+(**DO NOT TYPE THIS**):
 
 ```
 ...
@@ -400,6 +437,8 @@ Staphylococcus_aureus_subsp._aureus_NCTC_8325   11300   .       G       A       
 =2;DP4=0,0,1,0;MQ=42    GT:PL   1/1:40,3,0
 ...
 ```
+
+======================================================================
 
 To search quickly for a piece of text, you can type `/` like if we wanted to search for position `2584777` with `/2584777`
 
@@ -425,11 +464,16 @@ cat references/test.fasta | bcftools \
 
 You'll get an output that states something like: `Applied <x number of> variants`
 
-You've now made a consensus FASTA file that can be viewed in IGV!
+You've now made a consensus FASTA file that can be viewed in IGV 
+
+======================================================================
+
+(**DO NOT TYPE THIS**)!
 
 ```
 Neisseria_gonorrhoeae_strain_TUM19854   983869  .       G       A       10.7923 .       DP=1;SGB=-0.379885;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=42    GT:PL   1/1:40,3,0
 ```
+======================================================================
 For example, let's look at position 983869 of Neisseria gonorrhoeae in the file ^ and in IGV
 
 ![IGV](https://github.com/jhuapl-bio/omics_workshop/blob/main/imgs/IGV_variant_ng.png)
