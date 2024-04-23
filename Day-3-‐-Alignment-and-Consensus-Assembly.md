@@ -4,7 +4,7 @@
 FIRST STEP Open `Ubuntu` or `WSL` and type + hit enter:
 
 ```
-cd ~/omics_workshop && conda activate omics_workshop
+cd $HOME/omics_workshop && conda activate omics_workshop
 ```
 
 ### Short (Illumina) Reads
