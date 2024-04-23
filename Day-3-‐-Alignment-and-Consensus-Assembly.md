@@ -7,7 +7,7 @@ FIRST STEP Open `Ubuntu` or `WSL` and type + hit enter:
 cd $HOME/omics_workshop && conda activate omics_workshop
 ```
 
-**Note** the following commands oftentimes use `\` to dictate a multi-line file. You do **NOT** have to use it for the manual typing of the command. It is simply there for presentation purposes. For example
+**Note** the following commands oftentimes use `\` to dictate a multi-line file. You do **NOT** have to use it for the manual typing of the command. It is simply there for presentation purposes. For example, after writing (then hit **Enter/Return**)
 
 ```
 echo \
