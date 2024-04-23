@@ -13,7 +13,6 @@ cd $HOME/omics_workshop && conda activate omics_workshop
 echo \
 "hello \
 world"
-
 ```
 
 is the same as:
