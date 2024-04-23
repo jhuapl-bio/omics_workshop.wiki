@@ -45,6 +45,10 @@ kraken2 --report metagenomics/miseq.k2.report  --paired --out metagenomics/miseq
 
 You will see output like 
 
+======================================================================
+
+(**DO NOT TYPE THIS**)
+
 ```
 
 Loading database information... done.
@@ -53,13 +57,20 @@ Loading database information... done.
   290 sequences unclassified (0.37%)
 ```
 
+======================================================================
+
 This will make a kraken2 report and outfile in the `metagenomics` directory. Let's view the report file with `cat` like so
 
 ```
 cat metagenomics/miseq.k2.report 
 ```
 
-Which will have output like
+Which will have output like 
+
+======================================================================
+
+(**DO NOT TYPE THIS**)
+
 
 ```
  6.46  5040    5040    U       0       unclassified
@@ -89,6 +100,9 @@ Which will have output like
  ...
   0.19  152     152     S2      12814                           Respiratory syncytial virus
 ```
+
+======================================================================
+
 
 Notice the columns which are unanmed. I've truncated much of the output for readability. The columns are:
 
@@ -141,10 +155,16 @@ ktImportTaxonomy -t 5 -m 3 -o metagenomics/miseq.krona.html metagenomics/miseq.k
 
 Remember, the content of the k2 report looks like
 
+======================================================================
+
+(**DO NOT TYPE THIS**)
+
 ```
 Abundance classified_at_clade classified_at_taxon_only rank  taxid organismName
 14.34  11185   11185   S1      93061                       Staphylococcus aureus subsp. aureus NCTC 8325
 ```
+======================================================================
+
 
 So we want to set the magnitude to `-m 3` since Krona wants to get the size for each level rather than the aggregate across it AND all children to make the hierarchy we will sow in a moment. 
 
@@ -157,7 +177,7 @@ Now, open up the `metagenomics/miseq.krona.html` by double-clicking it. It shoul
 ktImportTaxonomy -t 5 -m 3 -o metagenomics/ont.krona.html metagenomics/ont.k2.report 
 ```
 
-IF you don't have the taxonomy.tab file, you can get it [here](https://github.com/jhuapl-bio/datasets/blob/main/databases/ncbi/taxonomy.tab.gz) or installing with the command:
+If you don't have the taxonomy.tab file, you can get it [here](https://github.com/jhuapl-bio/datasets/blob/main/databases/ncbi/taxonomy.tab.gz) or installing with the command:
 
 ```
 mkdir -p  ~/omics_workshop/downloads/ \
