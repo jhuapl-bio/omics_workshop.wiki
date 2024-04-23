@@ -228,7 +228,9 @@ Saccharomyces_cerevisiae_S288C_chromosome_I     1       230218  47      84078   
 samtools coverage --histogram  alignment/miseq.bam -o alignment/miseq.histogram
 ```
 
-It should look like this, with a command: `less alignment/miseq.histogram`
+It should look like this, with the command run: `less alignment/miseq.histogram`
+
+**Hint** Use the "up" and "down" arrow keys to scroll through the file on your terminal
 
 ======================================================================
 
