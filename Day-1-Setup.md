@@ -7,7 +7,7 @@
 When you complete the install script with success, always run:
 
 ```
-conda activate omics_workshop
+cd $HOME/omics_workshop && conda activate omics_workshop
 ```
 
 whenever you open a new WSL2 or Terminal instance
