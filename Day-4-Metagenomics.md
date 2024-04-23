@@ -179,6 +179,11 @@ ktImportTaxonomy -t 5 -m 3 -o metagenomics/ont.krona.html metagenomics/ont.k2.re
 
 If you don't have the taxonomy.tab file, you can get it [here](https://github.com/jhuapl-bio/datasets/blob/main/databases/ncbi/taxonomy.tab.gz) or installing with the command:
 
+
+======================================================================
+
+(**DO NOT TYPE THIS UNLESS YOU HAVE ISSUES WITH THIS STEP**)
+
 ```
 mkdir -p  ~/omics_workshop/downloads/ \
     && wget https://github.com/jhuapl-bio/datasets/raw/main/databases/ncbi/taxonomy.tab.gz \
@@ -186,6 +191,9 @@ mkdir -p  ~/omics_workshop/downloads/ \
     && gzip -f -d ~/omics_workshop/downloads/taxonomy.tab.gz  && \
     mv ~/omics_workshop/downloads/taxonomy.tab $(dirname $(which ktImportTaxonomy))/../opt/krona/taxonomy/
 ```
+
+======================================================================
+
 
 If you ran the `install.sh` script you should already have it in the correct location
 
