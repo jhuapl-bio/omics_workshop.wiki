@@ -200,6 +200,44 @@ Saccharomyces_cerevisiae_S288C_chromosome_I     1       230218  47      84078   
 
 ```
 
+### Making a Histogram of our coverage
+
+```
+samtools coverage --histogram  alignment/miseq.bam -o alignment/miseq.histogram
+```
+
+It should look like this, with a command: `less alignment/miseq.histogram`
+
+```
+Bacillus_subtilis_subsp._subtilis_str._168 (4.22Mbp)
+>  51.64% │     ▅  ▄    ▇▁ ▁   ▁   ▅▂        ▃▁             █│ Number of reads: 9682
+>  45.90% │▆▆▇▇ ██▇██ ▇▄██▇█▂▇▆█▃█ ██▅▇ ▃▇ ▆▂██▄▄▁▃█ ▆ ▇  ▇▇█│     (4 filtered)
+>  40.16% │██████████▇████████████▇████▁██ █████████▆█▇█▃▅███│ Covered bases:   2.10Mbp
+>  34.43% │███████████████████████████████▇██████████████████│ Percent covered: 49.79%
+>  28.69% │██████████████████████████████████████████████████│ Mean coverage:   0.69x
+>  22.95% │██████████████████████████████████████████████████│ Mean baseQ:      32.6
+>  17.21% │██████████████████████████████████████████████████│ Mean mapQ:       41.3
+>  11.48% │██████████████████████████████████████████████████│ 
+>   5.74% │██████████████████████████████████████████████████│ Histo bin width: 84.3Kbp
+>   0.00% │██████████████████████████████████████████████████│ Histo max bin:   57.379%
+          1       843.1K    1.69M     2.53M     3.37M      4.22M  
+
+Salmonella_enterica_subsp._enterica_serovar_Typhimurium_str_LT2 (4.86Mbp)
+>   0.84% │        █                                         │ Number of reads: 47
+>   0.75% │        █                                         │     (19 filtered)
+>   0.66% │        █                                         │ Covered bases:   5.7Kbp
+>   0.56% │        █                                ▇        │ Percent covered: 0.1165%
+>   0.47% │▄       █ ▄                              █        │ Mean coverage:   0.00121x
+>   0.38% │█▁      █ █                              █   ▁    │ Mean baseQ:      40
+>   0.28% │██      █ █                              █   █    │ Mean mapQ:       2.57
+>   0.19% │██▆  ▆  █ █        ▆                     █   █ ▆▆ │ 
+>   0.09% │███  █ ▃█ █ ▃ ▃    █     ▃   ▃         ▃ █▃ ▃█ ██▃│ Histo bin width: 97.1Kbp
+>   0.00% │███  █ ██ █ █ █    █     █   █         █ ██ ██ ███│ Histo max bin:   0.93876%
+          1       971.5K    1.94M     2.91M     3.89M      4.86M  
+```
+
+
+Where are the gaps? What has a "better" breadth or depth of coverage?
 
 ### Understanding parameter adjustments with Alignment (minimap2)
 
