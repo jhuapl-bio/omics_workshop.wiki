@@ -1,6 +1,13 @@
 
 ## Day 4 Metagenomics for agnostic classifications
 
+
+FIRST STEP Open `Ubuntu` or `WSL` and type + hit enter:
+
+```
+cd ~/omics_workshop && conda activate omics_workshop
+```
+
 ### Defining our command using Kraken2
 
 
