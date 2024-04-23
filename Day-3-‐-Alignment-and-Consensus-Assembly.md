@@ -7,6 +7,21 @@ FIRST STEP Open `Ubuntu` or `WSL` and type + hit enter:
 cd $HOME/omics_workshop && conda activate omics_workshop
 ```
 
+**Note** the following commands oftentimes use `\` to dictate a multi-line file. You do **NOT** have to use it for the manual typing of the command. It is simply there for presentation purposes. For example
+
+```
+echo \
+"hello \
+world"
+
+```
+
+is the same as:
+
+```
+echo "hello world"
+```
+
 ### Short (Illumina) Reads
 
 For paired-end, short reads we recommend Bowtie2, as it has shown to provide more efficient and accurate results over other aligners for a laptop deployment environment
