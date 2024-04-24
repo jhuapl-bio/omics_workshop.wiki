@@ -182,6 +182,42 @@ Expected command lint stdout/stderr
 ```
 ======================================================================
 
+## Get general alignment statistics
+
+```
+samtools flagstat alignment/miseq.bam
+```
+
+You should get output that looks like:
+
+======================================================================
+
+(**DO NOT TYPE THIS**)
+
+```
+78014 + 0 in total (QC-passed reads + QC-failed reads)
+78014 + 0 primary
+0 + 0 secondary
+0 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+70770 + 0 mapped (90.71% : N/A)
+70770 + 0 primary mapped (90.71% : N/A)
+78014 + 0 paired in sequencing
+39007 + 0 read1
+39007 + 0 read2
+2682 + 0 properly paired (3.44% : N/A)
+70694 + 0 with itself and mate mapped
+76 + 0 singletons (0.10% : N/A)
+4 + 0 with mate mapped to a different chr
+2 + 0 with mate mapped to a different chr (mapQ>=5)
+```
+
+======================================================================
+
+
+
+
 ## Get general Coverage Stats for your alignments
 
 ```
