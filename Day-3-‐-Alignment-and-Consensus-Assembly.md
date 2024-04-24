@@ -418,6 +418,7 @@ gzip -df --keep references/test.fasta.gz
 Next, let's use a large command to make a variant file. Don't worry, we'll break apart each piece. 
 
 ```
+mkdir -p variants
 
 bcftools \
     mpileup \
