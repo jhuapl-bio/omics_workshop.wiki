@@ -440,6 +440,14 @@ Look at the contents of the command:
   - `Output type: 'b' compressed BCF; 'u' uncompressed BCF; 'z' compressed VCF; 'v' uncompressed VCF [v]`
 - `-o` output filename set to `variants/miseq.bcf`
 
+
+If you experience an error with bcftools due to library issues 
+
+```
+conda install -c conda-forge bcftools "conda-forge::blas=*=openblas" gsl=2.7=he838d99_0
+
+```
+
 Since we need to index things for a downstream step from our vcf we then need to run:
 
 ```
