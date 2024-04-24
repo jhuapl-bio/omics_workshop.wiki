@@ -444,7 +444,7 @@ Look at the contents of the command:
 If you experience an error with bcftools due to library issues 
 
 ```
-conda install -c conda-forge bcftools "conda-forge::blas=*=openblas" gsl=2.7=he838d99_0
+conda install -y -c conda-forge bcftools "conda-forge::blas=*=openblas" gsl=2.7=he838d99_0
 
 ```
 
@@ -463,7 +463,7 @@ Congrats! You made your first variant-calling file. Let's take a look at the con
 **Hint** the output format is compressed (`.bcf` extension)! That means we need to run `gzip` to view it. If we run `-d` (decompress) and `-c` the output will go to your stdout/stderr and only in your terminal contents. It wont make a file but allows us to quickly view things if we pipe it to `less`
 
 ```
-gzip -dc variants/miseq.bcf  | less
+bcftools view variants/miseq.bcf  | less
 ```
 
 - `-d` Decompress the bcf file (compressed vcf filename)
