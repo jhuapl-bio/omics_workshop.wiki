@@ -470,6 +470,9 @@ bcftools view variants/miseq.bcf  | less
 - `-c` Put the contents to the terminal rather than make a new file
 
 To See contents:
+======================================================================
+
+(**DO NOT TYPE THIS**)!
 
 ```
 #fileformat=VCFv4.2
@@ -479,6 +482,10 @@ To See contents:
 ##reference=file://references/test.fasta
 ....
 ```
+
+======================================================================
+
+
 Near the top (we opened it in `less`, use `q` to quit) there is a lot of metadata. Unimportant, for the most part to use, but to downstream steps.
 
 Let's use the down-arrows on our keyboard to scroll to the actual contents of the variant analysis, which looks like 
