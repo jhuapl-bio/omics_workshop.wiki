@@ -556,3 +556,25 @@ For example, let's look at position 983869 of Neisseria gonorrhoeae in the file 
 
 
 [Day 4 - Metagenomics](Day-4-Metagenomics)
+
+
+
+## Finding New Packages
+
+Next, we will look into finding some additional bioinformatics tools on conda. Let's look at visualizing our bam output with `nanoplot`. This tool takes in a FASTQ file from ONT and generates QC plots for it OR we can visualize our BAM files like the alignment/miseq.bam files we made
+
+
+1. First, let's install it with:
+```
+conda install -c bioconda nanoplot
+```
+
+2. Next, we run the command on our ont.fastq files:
+
+```
+NanoPlot -t 12 --fastq fastq/ont.fastq.gz -o plots
+```
+
+You can then take a look at the plots in the "plots" directory
+
+
