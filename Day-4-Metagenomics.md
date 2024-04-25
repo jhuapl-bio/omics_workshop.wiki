@@ -22,6 +22,8 @@ mkdir -p metagenomics
 tar -k -C databases -xvzf databases/test_metagenome.tar.gz
 ```
 
+**IF THE COMMMAND ERRORS HERE IT ISNT A PROBLEM AND YOU CAN MOVE ON TO THE NEXT STEP**
+
 Remember these parameters for tar. They aren't important to [kraken2](https://github.com/DerrickWood/kraken2/wiki) but are useful when working with decompressing a tarball
 
 - `tar` a method of decompressing or compressing a directory into a single file. In this example, we are decompressing a tarball (`.tar`) that is also compressed (`.gz`)
