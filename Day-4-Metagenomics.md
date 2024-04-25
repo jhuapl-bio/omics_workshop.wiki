@@ -145,7 +145,11 @@ kraken2 \
    --out metagenomics/miseq.k2.viral.out \
    --paired fastq/miseq_reads_R1.fastq.gz fastq/miseq_reads_R2.fastq.gz
 ```
-Which will have output like 
+Which will have output like this if we read it with 
+
+```
+cat metagenomics/miseq.k2.viral.report
+```
 
 ======================================================================
 
