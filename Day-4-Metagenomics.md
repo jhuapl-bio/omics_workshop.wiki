@@ -140,7 +140,7 @@ Make sure you've updated the taxonomy before you do this. This should've occurre
 
 #### Making the Krona Plot
 
-Next, we need to use the NCBI taxonomy mapping for parent-child relationships and make the report. Let's make it in the `metagenomics` folder like so. This requires a taxonomy.tab file to be present. You can get it [here]() or by installing it from the command line like: 
+Next, we need to use the NCBI taxonomy mapping for parent-child relationships and make the report. Let's make it in the `metagenomics` folder like so. This requires a taxonomy.tab file to be present. You can get it [here](https://github.com/jhuapl-bio/datasets/blob/main/databases/ncbi/taxonomy.tab.gz) or by installing it from the command line like: 
 
 #### Illumina Reads
 
