@@ -253,6 +253,10 @@ mkdir -p  ~/omics_workshop/downloads/ \
 3. Decompress the file with `tar -xvzf $database.tar.gz. You will need to know where it is located in your downloads folder. you can also copy the url of the .tar.gz and run `wget $url` then run `tar -xvzf database.tar.gz`
 4. Change the `--db` paramater to your database of choice
 
+For instance: `kraken2 --report metagenomics/miseq.k2.report  --paired --out metagenomics/miseq.k2.out --db $databasefolder fastq/miseq_reads_R1.fastq.gz fastq/miseq_reads_R2.fastq.gz`
+
+where $database is the database of your choice. Double check the name with a `ls` in the folder
+
 
 If you ran the `install.sh` script you should already have it in the correct location
 
