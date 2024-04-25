@@ -132,6 +132,50 @@ See [docs](https://github.com/DerrickWood/kraken2/blob/master/docs/MANUAL.markdo
 
 Lastly, do you notice any organisms missing from the alignment coverage stats?
 
+### Testing out a different Database
+
+What if, instead, we wanted to use a set of indices (a database) that is tailored for another set of targets? For example, what if we wanted to only classify viruses present in the sample?
+
+We can run:
+
+```
+kraken2 \
+   --db ~/Desktop/mytax/k2_viral \
+   --report metagenomics/miseq.k2.viral.report \
+   --out metagenomics/miseq.k2.viral.out \
+   --paired fastq/miseq_reads_R1.fastq.gz fastq/miseq_reads_R2.fastq.gz
+```
+Which will have output like 
+
+======================================================================
+
+(**DO NOT TYPE THIS**)
+
+```
+39007 sequences (21.72 Mbp) processed in 1.811s (1292.4 Kseq/m, 719.68 Mbp/m).
+  807 sequences classified (2.07%)
+  38200 sequences unclassified (97.93%)
+```
+
+And the file will look like:
+
+```
+97.93  38200   38200   U       0       unclassified
+  2.07  807     0       R       1       root
+  2.07  807     0       D       10239     Viruses
+  1.78  694     0       D1      2731341     Duplodnaviria
+  1.78  694     0       K       2731360       Heunggongvirae
+  1.78  694     0       P       2731618         Uroviricota
+  1.78  694     62      C       2731619           Caudoviricetes
+  0.45  174     0       G       680116              Spbetavirus
+  0.45  174     0       S       66797                 Spbetavirus SPbeta
+  0.45  174     174     S1      2932878                 Bacillus phage SPBc2
+```
+
+Notice any interesting characteristics of these results, relative to the other database we used?
+
+======================================================================
+
 
 ### Make a Krona Plot
 
