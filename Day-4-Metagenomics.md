@@ -24,6 +24,7 @@ tar -k -C databases -xvzf databases/test_metagenome.tar.gz
 
 Remember these parameters for tar. They aren't important to [kraken2](https://github.com/DerrickWood/kraken2/wiki) but are useful when working with decompressing a tarball
 
+- `tar` a method of decompressing or compressing a directory into a single file. In this example, we are decompressing a tarball (`.tar`) that is also compressed (`.gz`)
 - `-C` Change to directory to perform decompressing. This is where the files will live after decompression has taken place
 - `-k` Keep the original tarball. Omit this in most cases if you dont want to store as much as soon as you've decompressed.
 - `-x` Extract - used for decompressing
