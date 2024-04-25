@@ -246,6 +246,14 @@ mkdir -p  ~/omics_workshop/downloads/ \
 ======================================================================
 
 
+## Using a larger database for your own use case
+
+1. Head [here](https://benlangmead.github.io/aws-indexes/k2) to select the database you want
+2. Select the .tar.gz to download
+3. Decompress the file with `tar -xvzf $database.tar.gz. You will need to know where it is located in your downloads folder. you can also copy the url of the .tar.gz and run `wget $url` then run `tar -xvzf database.tar.gz`
+4. Change the `--db` paramater to your database of choice
+
+
 If you ran the `install.sh` script you should already have it in the correct location
 
 [Day 6](wiki/Day-6-Phylogenetics)
