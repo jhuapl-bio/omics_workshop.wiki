@@ -71,7 +71,11 @@ conda activate omics_workshop
 
 (**DO NOT TYPE THIS UNLESS YOU HAVE ISSUES WITH THIS STEP**)
 
-If you ever have a segmentation fault at the `kraken2` step, then run `conda remove -y kraken2 && conda install -c bioconda -y kraken2`
+If you ever have a segmentation fault at the `kraken2` step, then run 
+
+```
+conda remove -y kraken2 && conda install -c bioconda -y kraken2
+```
 
 ======================================================================
 
