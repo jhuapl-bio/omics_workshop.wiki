@@ -141,7 +141,7 @@ We can run:
 
 ```
 kraken2 \
-   --db ~/Desktop/mytax/k2_viral \
+   --db databases/k2_viral \
    --report metagenomics/miseq.k2.viral.report \
    --out metagenomics/miseq.k2.viral.out \
    --paired fastq/miseq_reads_R1.fastq.gz fastq/miseq_reads_R2.fastq.gz
