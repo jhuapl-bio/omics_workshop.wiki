@@ -1,4 +1,4 @@
-
+The original code and author of this exercise can be found here: https://github.com/surh/scip_barplot/blob/master/extended_example.Rmd
 
 Once you have everything you need, start an R session and load the tidyverse
 package:
